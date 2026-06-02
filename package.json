@@ -1,0 +1,17 @@
+{
+  "name": "girin-multisig-rescue-poc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Proof of concept: convert a compromised XRPL account into a multisig-protected account so the leaked private key alone can no longer move funds.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "xrpl": "^4.4.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.3"
+  }
+}
